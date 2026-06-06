@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME - IFSP - Pirituba - DWBA4</title>
+    <link rel="icon" type="image/png" href="img/ifsp.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-left">
+                <a href="index.html">HOME</a>
+                <div class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">CURSOS</a>
+                    <div class="dropdown-content">
+                        <a href="paginas/ads.html">Análise e Desenvolvimento de Sistemas</a>
+                        <a href="paginas/engenharia-producao.html">Engenharia de Produção</a>
+                        <a href="paginas/gestao-ti.html">Gestão de TI</a>
+                        <a href="paginas/letras.html">Letras</a>
+                        <a href="paginas/gestao-publica.html">Gestão Pública</a>
+                    </div>
+                </div>
+                <a href="paginas/contato.html">CONTATO</a>
+                <a href="paginas/eventos.html">EVENTOS</a>
+                <a href="paginas/entrar.html">ENTRAR</a>
+            </div>
+            <div class="nav-right">
+                <a href="paginas/sobre.html">SOBRE</a>
+            </div>
+        </nav>
+        <div class="green-stripe">
+            <a href="index.html"><img src="img/Logo.jpg" alt="Logo IFSP" class="logo-img"></a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Início do SlideShow -->
+        <div class="slideshow-container" id="mainSlideshow">
+            <div id="slideCounter" class="slide-counter">1 / 4</div>
+            <div class="slide fade">
+                <img src="img/eleicoes.jpg" alt="Eleições">
+            </div>
+            <div class="slide fade">
+                <img src="img/snct.jpg" alt="SNCT">
+            </div>
+            <div class="slide fade">
+                <img src="img/residencia.png" alt="Residência">
+            </div>
+            <div class="slide fade video-slide">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/yVbOcB1ryh0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <a class="prev" id="prevSlide">&#10094;</a>
+            <a class="next" id="nextSlide">&#10095;</a>
+        </div>
+        <div class="dots-container" id="slideshowDots">
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+            <span class="dot" data-slide="3"></span>
+            <span class="dot" data-slide="4"></span>
+        </div>
+        <!-- Fim do SlideShow -->
+
+        <section class="grid-container">
+            <div class="grid-item">
+                <img src="img/eleicoes.jpg" alt="Eleições IFSP">
+                <strong>Radar IFSP: informe-se sobre as eleições do dia 13 de outubro</strong>
+                <p>Todos os alunos e servidores podem votar; acesse aqui a cabine de votação online do seu câmpus</p>
+            </div>
+            <div class="grid-item">
+                <img src="img/snct.jpg" alt="Semana Nacional de Ciência e Tecnologia">
+                <strong>IFSP: SNCT reúne atividades entre 19 e 24 de outubro</strong>
+                <p>Programação reunirá iniciativas para aproximar pesquisadores e atividades culturais</p>
+            </div>
+            <div class="grid-item">
+                <img src="img/residencia.png" alt="Residência Pedagógica 2020">
+                <strong>IFSP oferece bolsa aos voluntários da Residência Pedagógica</strong>
+                <p>Bolsa de R$ 400,00 será paga pelo período de três meses</p>
+            </div>
+            <div class="grid-item">
+                <img src="img/maratona.jpeg" alt="III INTERIFS 2020">
+                <strong>Inscrições abertas para a III Maratona InterIF</strong>
+                <p>Maratona de programação do IFSP será realizada online, no dia 31 de outubro; inscrições até 26 de outubro</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#top"><img src="img/MoveTop.png" alt="Mova para cima"></a>
+        <br>
+        <a href="https://www.facebook.com/ifsppirituba" target="_blank"><img src="img/facebook.png" alt="Link Facebook"></a>
+        <p>Endereço: Av. Mutinga, 951 - Jardim Santo Elias - CEP: 05110-000 - São Paulo/SP - Contato: (011) 2504-0100</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

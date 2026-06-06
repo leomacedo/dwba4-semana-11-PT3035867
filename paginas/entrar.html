@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Entrar - IFSP - Pirituba</title>
+    <link rel="icon" type="image/png" href="../img/ifsp.png" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="nav-left">
+          <a href="../index.html">HOME</a> |
+          <div class="dropdown">
+            <a href="javascript:void(0)" class="dropbtn">CURSOS</a>
+            <div class="dropdown-content">
+              <a href="ads.html">ADS</a>
+              <a href="engenharia-producao.html">Engenharia de Produção</a>
+              <a href="gestao-ti.html">Gestão de TI</a>
+              <a href="letras.html">Letras</a>
+              <a href="gestao-publica.html">Gestão Pública</a>
+            </div>
+          </div>
+          <a href="contato.html">CONTATO</a>
+          <a href="eventos.html">EVENTOS</a>
+          <a href="entrar.html">ENTRAR</a>
+        </div>
+        <div class="nav-right">
+          <a href="sobre.html">SOBRE</a>
+        </div>
+      </nav>
+      <div class="green-stripe">
+        <a href="../index.html"
+          ><img src="../img/Logo.jpg" alt="Logo IFSP" class="logo-img"
+        /></a>
+      </div>
+    </header>
+
+    <main class="login-page-main">
+      <div class="login-card">
+        <img src="../img/ifsp.png" alt="IF Logo" class="center-logo" />
+        <h2>Faça login</h2>
+
+        <form id="formLogin">
+          <div class="stacked-inputs">
+            <input
+              type="text"
+              id="usuario"
+              name="usuario"
+              placeholder="E-mail"
+              value=""
+              required
+            />
+            <input
+              type="password"
+              id="senha"
+              name="senha"
+              placeholder="Senha"
+              value=""
+              required
+            />
+          </div>
+
+          <div class="remember-container">
+            <input type="checkbox" id="lembrar" name="lembrar" />
+            <label for="lembrar">Lembrar de mim</label>
+          </div>
+
+          <a href="#" class="forgot-password-link">Esqueci a senha</a>
+
+          <button type="submit" class="btn-login-blue">Login</button>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      <a href="https://www.facebook.com/ifsppirituba" target="_blank"
+        ><img
+          src="../img/facebook.png"
+          alt="Link para o Facebook do IFSP Pirituba"
+      /></a>
+      <p>
+        Endereço: Av. Mutinga, 951 - Jardim Santo Elias - CEP: 05110-000 - São
+        Paulo/SP - Contato: (011) 2504-0100
+      </p>
+    </footer>
+    <script src="../js/script.js"></script>
+  </body>
+</html>

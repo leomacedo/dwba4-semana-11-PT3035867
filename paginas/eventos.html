@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos - IFSP - Pirituba</title>
+    <link rel="icon" type="image/png" href="../img/ifsp.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-left">
+                <a href="../index.html">HOME</a> |
+                <div class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">CURSOS</a>
+                    <div class="dropdown-content">
+                        <a href="ads.html">ADS</a>
+                        <a href="engenharia-producao.html">Engenharia de Produção</a>
+                        <a href="gestao-ti.html">Gestão de TI</a>
+                        <a href="letras.html">Letras</a>
+                        <a href="gestao-publica.html">Gestão Pública</a>
+                    </div>
+                </div>
+                <a href="contato.html">CONTATO</a>
+                <a href="eventos.html">EVENTOS</a>
+                <a href="entrar.html">ENTRAR</a>
+            </div>
+            <div class="nav-right">
+                <a href="sobre.html">SOBRE</a>
+            </div>
+        </nav>
+        <div class="green-stripe">
+            <a href="../index.html"><img src="../img/Logo.jpg" alt="Logo IFSP" class="logo-img"></a>
+        </div>
+    </header>
+
+    <main>
+        <h2>Inscreva-se</h2>
+
+        <form id="formEvento">
+            <fieldset>
+                <legend>Evento</legend>
+                <div class="form-row">
+                    <label for="eventoSelect">Evento:</label>
+                    <select id="eventoSelect" name="evento" required>
+                        <option value="">-- Selecione --</option>
+                        <option value="voe">Voe sem asas</option>
+                        <option value="tecnologia">Semana de tecnologia</option>
+                        <option value="festa">Festa junina</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Informações de acesso</legend>
+                <div class="form-row"><label for="usuario">Usuário:</label><input type="text" id="usuario" name="usuario" required></div>
+                <div class="form-row"><label for="senha">Senha:</label><input type="password" id="senha" name="senha" required></div>
+                <div class="form-row"><label for="confirmaSenha">Confirme a senha:</label><input type="password" id="confirmaSenha" name="confirmaSenha" required></div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Informações Pessoais</legend>
+                <div class="form-row"><label for="nome">Nome completo:</label><input type="text" id="nome" name="nome" required></div>
+                <div class="form-row"><label for="email">E-mail:</label><input type="email" id="email" name="email" required></div>
+                <div class="form-row">
+                    <label for="celular">Celular:</label>
+                    <input type="text" id="celular" name="celular" maxlength="15" minlength="15" placeholder="(99) 99999-9999" required>
+                </div>
+
+                <fieldset>
+                    <legend>Sexo</legend>
+                    <label><input type="radio" name="sexo" value="M" required> Masculino</label>
+                    <label><input type="radio" name="sexo" value="F" required> Feminino</label>
+                </fieldset>
+
+                <div class="form-row"><label for="dataNascimento">Data de nascimento:</label><input type="date" id="dataNascimento" name="dataNascimento" required></div>
+                <div class="form-row"><label for="cor">Cor favorita:</label><input type="color" id="cor" name="cor" value="#000000" required></div>
+                <div class="form-row"><label for="github">Perfil no GitHub:</label><input type="url" id="github" name="github" placeholder="https://github.com/..." required></div>
+            </fieldset>
+
+            <div class="button-container">
+                <button type="submit" id="btnInscrever">Inscrever</button>
+                <button type="reset" id="btnLimpar">Limpar</button>
+            </div>
+        </form>
+    </main>
+    <footer>
+        <a href="https://www.facebook.com/ifsppirituba" target="_blank"><img src="../img/facebook.png" alt="Link para o Facebook do IFSP Pirituba"></a>
+        <p>Endereço: Av. Mutinga, 951 - Jardim Santo Elias - CEP: 05110-000 - São Paulo/SP - Contato: (011) 2504-0100</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>
